@@ -1,0 +1,37 @@
+# --- Allgemein / OS ---
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.local
+.env
+.env.*
+!.env.example
+
+# --- Node / Frontend (app/) ---
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+coverage/
+.vite/
+
+# --- Go ---
+bin/
+*.exe
+*.test
+*.out
+vendor/
+
+# --- Java (später) ---
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.iml
+.idea/
+
+# --- VS Code / Cursor (optional: eigene User-Settings nicht committen) ---
+# .vscode/  # auskommentieren, wenn ihr Team-Settings versionieren wollt

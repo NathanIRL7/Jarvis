@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1419;
+  --text: #e7ecf1;
+  --bubble-user-bg: #1e3a5f;
+  --bubble-user-border: #2d5080;
+  --bubble-assistant-bg: #1a222c;
+  --bubble-assistant-border: #2a3542;
+  --input-bg: #151c24;
+  --input-border: #2a3542;
+  --focus: #5b9fd4;
+  --button-bg: #2d6a9f;
+  --button-text: #f0f4f8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100%;
+}
